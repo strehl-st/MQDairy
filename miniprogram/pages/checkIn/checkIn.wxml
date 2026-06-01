@@ -1,0 +1,27 @@
+<!--pages/checkIn/checkIn.wxml-->
+<navigation-bar backgroundBar="{{false}}"></navigation-bar>
+<view class="checkBackground">
+    <view class="checkTitle">
+        <view class="checkTitleText">肌肉训练</view>
+        <image mode="widthFix" class="checkTitleImage" src="/static/checkInTitle.png"></image>
+    </view>
+    <view class="checkInfo">
+        <view class="checkInfoImage">
+            <image></image>
+        </view>
+        <view style="margin-left: 10px;">
+            <view class="checkInfo1">
+                <view class="checkInfo11">美齐医生</view>
+                <view class="checkInfo12">我的打卡></view>
+                <view class="checkInfo13">123</view>
+            </view>
+            <view class="checkInfo2">完成今日打卡，坚持就是胜利~</view>
+        </view>
+    </view>
+    <image mode="widthFix" class="checkInImage" src="/static/checkImg.png"></image>
+    <view class="checkCalendar">
+        <view class="checkCalendarTitle">
+            <view class="checkCalendarTitle1">{{'<'}}</view>
+        </view>
+    </view>
+</view>

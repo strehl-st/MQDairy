@@ -1,0 +1,83 @@
+<!--index.wxml-->
+<button>123</button>
+<view class="container">
+    <view class="userinfo">
+        <!-- 佩戴计时模块 -->
+        <block>
+            <view class="{{ifStartWear?'clockBackground2':'clockBackground'}}">
+                <text wx:if="{{!ifStartWear}}" class="clockText">开始佩戴牙套后需保证每天佩戴时长哦~</text>
+                <view wx:if="{{ifStartWear}}" class="clockText">
+                    <image mode="widthFix" class="" style="width: 20px;" src="/static/list.png"></image>
+                </view>
+                <clock durationTime="1200" ifStartWear="{{ifStartWear}}" ifWear="{{ifWear}}" ></clock>
+                <view class="clockButton" bindtap="wearChange">
+                    <view class="clockButtonBG1" style="--clockButtonColor1--:{{ifStartWear?(ifWear?'#F1D311':'#b9f293'):'#a8a0a0'}}"></view>
+                    <view class="clockButtonBG2" style="--clockButtonColor2--:{{ifStartWear?(ifWear?'#EEDA56':'#a6e17f'):'#928C8C'}}"></view>
+                    <text class="clockButtonText">{{ifStartWear?(ifWear?'摘下牙套':'开始佩戴'):'尚未开始佩戴'}}</text>
+                </view>
+            </view>
+            <view wx:if="{{ifStartWear}}" class="clockTimeBoard" bind:tap="toStats">
+                <view class="clcokTimeText" style="display: flex; justify-content: center; line-height: 40px;margin-top: 2px;">
+                    <view style="font-size: 24px;font-weight: bold;">{{wearTime.today}}</view>
+                    <view style="margin-top: 2px;">小时</view>
+                </view>
+                <view class="clcokTimeText" style="display: flex; justify-content: center; line-height: 40px;margin-top: 2px;">
+                    <view style="font-size: 24px;font-weight: bold;">{{wearTime.all}}</view>
+                    <view style="margin-top: 2px;">小时</view>
+                </view>
+                <view class="clcokTimeText" style="display: flex; justify-content: center; line-height: 40px;margin-top: 2px;">
+                    <view style="font-size: 24px;font-weight: bold;">{{wearTime.average}}</view>
+                    <view style="margin-top: 2px;">小时</view>
+                </view>
+                <view class="clcokTimeText">今日佩戴</view>
+                <view class="clcokTimeText">连续佩戴</view>
+                <view class="clcokTimeText">平均佩戴</view>
+            </view>
+        </block>
+        <!-- 复诊日程 正畸打卡 -->
+        <block>
+            <view class="dairyButton">
+                <view class="referralButton" bind:tap="toSchedule">
+                    <view class="dairyButtonText">复诊日程</view>
+                    <image mode="widthFix" class="dairyButtonImage" style="width: 110px; padding-top: 6px; margin-left: 8px;" src="/static/referral.png"></image>
+                    <image mode="widthFix" class="dairyButtonOpacity" src="/static/diaryOpacity.png"></image>
+                </view>
+                <view class="recordButton" bind:tap="toMyCheck">
+                    <view class="dairyButtonText">正畸打卡</view>
+                    <image mode="widthFix" class="dairyButtonImage" style="width: 120px;" src="/static/record.png"></image>
+                    <image mode="widthFix" class="dairyButtonOpacity" src="/static/diaryOpacity.png"></image>
+                </view>
+            </view>
+        </block>
+        <!-- 矫治问题列表 -->
+        <block>
+            <view class="questionList" style="display:flex; flex-direction:column">
+                <view class="listItem" wx:for="{{questionList}}" wx:key="index">
+                    <text class="listTitle">{{item.title}}</text>
+                    <text class="listContent">{{item.content}}</text>
+                </view>
+            </view>
+        </block>
+    </view>
+    <!-- 用户信息测试内容可删除 -->
+    <view class="usermotto" wx:if="{{true}}">
+        <block wx:if="{{!hasUserInfo}}">
+            <button wx:if="{{canIUseGetUserProfile}}" bindtap="getUserProfile"> 111</button>
+            <button wx:elif="{{canIUse}}" open-type="getUserInfo" bindgetuserinfo="getUserInfo"> </button>
+            <view wx:else></view>
+        </block>
+        <block wx:else>
+            <image bindtap="bindViewTap" class="userinfo-avatar" src="{{userInfo.avatarUrl}}" mode="cover"></image>
+            <text class="userinfo-nickname">{{userInfo.nickName}}</text>
+        </block>
+    </view>
+    <modal
+        title="绑定就诊病例"
+        visible="{{ifShowModal}}"
+        bind:confirm="handleModalConfirm"
+        bind:cancel="handleModalCancel">
+        <view class="usermodal">
+        
+        </view>
+    </modal>
+</view>

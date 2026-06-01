@@ -1,0 +1,25 @@
+<navigation-bar leftBar="{{true}}"></navigation-bar>
+<view class="container">
+    <view class="newsBackground">
+        <view class="newsNotification">
+            <view class="newsNotificationText">开启消息通知，第一时间获取消息提醒！</view>
+            <view class="newsNotificationButton">开启</view>
+        </view>
+        <view class="newsContent" bind:tap="">
+            <image mode="widthFix" class="" src="/static/comments.png" style="width:36px;height: 36px;margin-left: 10px;"></image>
+            <view class="newsContent1">
+                <view style="font-size: 14px;color: #3D3D3D;">评论我的</view>
+                <view style="font-size: 12px;color: #757575;">非常棒！建议继续跟着视频...</view>
+            </view>
+            <view class="newsTime">2023-07-27  15:53</view>
+        </view>
+        <view class="newsContent">
+            <image mode="widthFix" class="" src="/static/comments.png" style="width:36px;height: 36px;margin-left: 10px;"></image>
+            <view class="newsContent1">
+                <view style="font-size: 14px;color: #3D3D3D;">提醒我的</view>
+                <view style="font-size: 12px;color: #757575;">拔牙后需事项</view>
+            </view>
+            <view class="newsTime">2023-07-27  15:53</view>
+        </view>
+    </view>
+</view>

@@ -1,0 +1,12 @@
+<!--components/navigation_bar.wxml-->
+<view class="navigation">
+    <image wx:if="{{backgroundBar}}" mode="aspectFill" class="navigation-bg" src="/static/titleBackground.png"></image>
+    <view wx:if="{{leftBar}}" class="navigation-left" style="top:{{height}}px">
+        <image mode="widthFix" class="navigation-bar" style="margin-left: 10px;" src="/static/barLeft.png" bind:tap="_navback"></image>
+        <image mode="heightFix" style="height: 16px;opacity:0.5;" src="/static/barDivider.png"></image>
+        <image mode="widthFix" class="navigation-bar" style="margin-right: 10px;" src="/static/barHome.png" bind:tap="_backhome"></image>
+    </view>
+    <image wx:if="{{middleBar}}" mode="widthFix" class="navigation-title" src="/static/diaryTitle.png"></image>
+    <image mode="widthFix" class="navigation-book" src="/static/titleBook.png"></image>
+</view>
+<image wx:if="{{backgroundBar}}" mode="aspectFill" class="navigation-bg2" src="/static/titleBackground.png"></image>

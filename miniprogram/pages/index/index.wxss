@@ -1,0 +1,198 @@
+/**index.wxss**/
+page{
+    --clockButtonColor1--:#a8a0a0;
+    --clockButtonColor2--:#928C8C;
+}
+.userinfo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #aaa;
+    width: 100%;
+    z-index: 2;
+}
+
+.clockBackground{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 364px;
+    border-radius: 20px;
+    opacity: 1;
+    background: #E7F6FC;
+}
+
+.clockBackground2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 450px;
+    border-radius: 20px;
+    opacity: 1;
+    background: #E7F6FC;
+}
+
+.clockText{
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #3D3D3D;
+    margin-top: 20px;
+}
+
+.clockButton{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.clockButtonBG1{
+    width: 256px;
+    height: 45px;
+    border-radius: 20px;
+    background: var(--clockButtonColor1--);
+}
+
+.clockButtonBG2{
+    width: 216px;
+    height: 45px;
+    margin-top: -45px;
+    border-radius: 20px;
+    background: var(--clockButtonColor2--);
+    box-shadow: 0px 4px 10px 0px rgba(0, 0, 0, 0.3);
+}
+
+.clockButtonText{
+    font-size: 18px;
+    font-weight: normal;
+    text-align: center;
+    color: #FFFFFF;
+    margin-top: -45px;
+    line-height: 45px;
+}
+
+.clockTimeBoard{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    /* align-items: center; */
+    width: 87.5%;
+    height: 76px;
+    margin-top: -38px;
+    margin-bottom: -20px;
+    border-radius: 8px;
+    opacity: 1;
+    background: #FFFFFF;
+    box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.302);
+}
+
+.clcokTimeText{
+    width: 33%;
+    height: 38px;
+    line-height: 25px;
+    text-align: center;
+    color: #3D3D3D;
+}
+
+.dairyButton{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 87.5%;
+    margin-top: 40px;
+}
+
+.referralButton{
+    position: relative;
+    width: 49%;
+    height: 90px;
+    border-radius: 10px;
+    background: #DCECF9;
+    overflow: hidden;
+}
+
+.recordButton{
+    position: relative;
+    width: 49%;
+    height: 90px;
+    /* margin-left: 10px; */
+    border-radius: 10px;
+    background: #F9E2E2;
+    overflow: hidden;
+}
+
+.dairyButtonText{
+    position: absolute;
+    left: 12px;
+    top: 16px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #485271;
+}
+
+.dairyButtonImage{
+    position: absolute;
+    left: 70px;
+    top: 5px;
+}
+
+.dairyButtonOpacity{
+    position: absolute;
+    width: 100%;
+    margin-top: 70px;
+}
+
+.questionList{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.listItem{
+    margin-top: 10px;
+    padding-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: 1px solid #D8D8D8;
+}
+
+.listItem:first-child{
+    border-top: 0;
+}
+
+.listTitle{
+    width: 87.5%;
+    font-size: 16px;
+    font-weight: 500;
+    color: #3D3D3D;
+}
+
+.listContent{
+    width: 87.5%;
+    margin-top: 5px;
+    font-size: 14px;
+    overflow: hidden;
+    text-overflow:ellipsis;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+}
+
+.userinfo-avatar {
+    overflow: hidden;
+    width: 128rpx;
+    height: 256rpx;
+    margin: 20rpx;
+    border-radius: 50%;
+    margin-top: 500px;
+}
+
+.usermodal {
+    width: 100%;
+    height: 104px;
+    background: #F5F5F5;
+}

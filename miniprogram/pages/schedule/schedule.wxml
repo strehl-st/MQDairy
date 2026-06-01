@@ -1,0 +1,20 @@
+<!--pages/schedule/schedule.wxml-->
+<navigation-bar leftBar="{{true}}"></navigation-bar>
+<view class="container">
+    <view class="scheduleBackground">
+        <view wx:if="{{schedule}}" style="width: 90%;">
+            <view class="scheduleBlock">
+                <view class="scheduleBlockRow">
+                    <view class="scheduleBlockRowText">2023年10月9日（上午）</view>
+                    <image mode="widthFix" class="" style="width: 10px;margin-right: 2px;" src="/static/location.png"></image>
+                    <view style="font-size: 12px;margin-right: 5px;color: #3D3D3D;">杭州市口腔医院城西分院</view>
+                </view>
+            </view>
+            <view class="scheduleNotice">尽量准时复诊哦~</view>
+        </view>
+        <view wx:else class="scheduleNot">
+            <view>尚未有任何复诊日程哦~</view>
+            <view style="margin-top: 10px;">如有需要请联系医生~</view>
+        </view>
+    </view>
+</view>

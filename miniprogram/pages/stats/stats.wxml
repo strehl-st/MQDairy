@@ -1,0 +1,42 @@
+<!--pages/stats/stats.wxml-->
+<navigation-bar leftBar="{{true}}"></navigation-bar>
+<view class="container">
+    <view class="statsBackground">
+        <view class="statsButton">
+            <view class="statsButton1" style="background-color: {{buttonColor1}};" bind:tap="buttonChange" data-num="1">每日</view>
+            <view class="statsButton1" style="background-color: {{buttonColor2}};" bind:tap="buttonChange" data-num="2">每周</view>
+            <view class="statsButton1" style="background-color: {{buttonColor3}};" bind:tap="buttonChange" data-num="3">每月</view>
+        </view>
+        <view class="statsTime">2023/9/8—2023/9/14</view>
+        <view style="border: 1px solid;width: 90%;height: 165px;"></view>
+        <view class="statsAverage">
+            <view class="statsAverageColumn">
+                <view class="statsAverageTime">
+                    <view class="statsAverageTime1">16.3</view>
+                    <view class="statsAverageTime2">小时</view>
+                </view>
+                <view>7日平均</view>
+            </view>
+            <view class="statsAverageColumn">
+                <view class="statsAverageTime">
+                    <view class="statsAverageTime1">21.1</view>
+                    <view class="statsAverageTime2">小时</view>
+                </view>
+                <view>30日平均</view>
+            </view>
+            <view class="statsAverageColumn">
+                <view class="statsAverageTime">
+                    <view class="statsAverageTime1">20.6</view>
+                    <view class="statsAverageTime2">小时</view>
+                </view>
+                <view>90日平均</view>
+            </view>
+        </view>
+        <view class="statsTitle"><view>每副牙套总佩戴时数</view></view>
+        <view wx:for="{{wearTime}}" wx:key="index" class="statsWearTime">
+            <view>第{{item.index}}副</view>
+            <view>{{item.time}}小时</view>
+        </view>
+        <view style="margin-bottom: 24px;"></view>
+    </view>
+</view>

@@ -1,0 +1,52 @@
+{
+    "pages": [
+        "pages/index/index",
+        "pages/news/news",
+        "pages/myInfor/myInfor",
+        "pages/logs/logs",
+        "pages/information/information",
+        "pages/stats/stats",
+        "pages/myCheck/myCheck",
+        "pages/schedule/schedule",
+        "pages/checkIn/checkIn",
+        "pages/checkRecord/checkRecord"
+    ],
+    "window": {
+        "backgroundTextStyle": "light",
+        "navigationBarBackgroundColor": "#fff",
+        "navigationBarTextStyle": "white",
+        "navigationStyle": "custom"
+    },
+    "tabBar": {
+        "custom": false,
+        "selectedColor": "#2D8CF0",
+        "borderStyle": "white",
+        "list": [
+            {
+                "pagePath": "pages/index/index",
+                "iconPath": "static/homePageTab.png",
+                "selectedIconPath": "static/homePageTabSelect.png",
+                "text": "首页"
+            },
+            {
+                "pagePath": "pages/news/news",
+                "iconPath": "static/newsPageTab.png",
+                "selectedIconPath": "static/newsPageTabSelect.png",
+                "text": "消息"
+            },
+            {
+                "pagePath": "pages/myInfor/myInfor",
+                "iconPath": "static/minePageTab.png",
+                "selectedIconPath": "static/minePageTabSelect.png",
+                "text": "我的"
+            }
+        ]
+    },
+    "style": "v2",
+    "sitemapLocation": "sitemap.json",
+    "permission": {
+        "scope.camera": {
+            "desc": "用于拍摄照片或录制视频"
+        }
+    }
+}

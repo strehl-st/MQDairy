@@ -1,0 +1,42 @@
+<!--pages/myInfor/myInfor.wxml-->
+<navigation-bar leftBar="{{true}}" middleBar="{{false}}"></navigation-bar>
+<view class="container">
+    <view class="infoBcakground" style="margin-top: 0.8vh;width: 100%;">
+        <view class="infoRow1">
+            <image mode="widthFix" class="infoImage"></image>
+            <view class="infoName">
+                <view wx:if="{{!onLogin}}" class="infoName1">未绑定病例</view>
+                <view wx:if="{{onLogin}}" class="infoName2">金凯洋</view>
+                <view class="infoBind">
+                    <view wx:if="{{onLogin&&onBind}}" class="infoNameBind1">已绑定病例</view>
+                    <view wx:if="{{onLogin&&!onBind}}" class="infoNameBind2">未绑定病例</view>
+                    <view wx:if="{{onLogin&&!onBind}}" class="infoBindTip">联系医生绑定就诊病例哦~</view>
+                </view>
+            </view>
+        </view>
+        <view class="infoRow2" bind:tap="toInformation">
+            <image mode="widthFix" class="infoRowImage" src="/static/info1.png"></image>
+            <view class="infoRowTitle">个人资料</view>
+            <view wx:if="{{onLogin}}" class="infoRowRight">></view>
+        </view>
+        <view class="infoRow2">
+            <image mode="widthFix" class="infoRowImage" src="/static/info2.png"></image>
+            <view class="infoRowTitle">设置</view>
+            <view wx:if="{{onLogin}}" class="infoRowRight">></view>
+        </view>
+        <view class="infoRow2">
+            <image mode="widthFix" class="infoRowImage" src="/static/info3.png"></image>
+            <view class="infoRowTitle">常见问题</view>
+            <view wx:if="{{onLogin}}" class="infoRowRight">></view>
+        </view>
+        <view class="infoRow2">
+            <image mode="widthFix" class="infoRowImage" src="/static/info4.png"></image>
+            <view class="infoRowTitle">关于我们</view>
+            <view wx:if="{{onLogin}}" class="infoRowRight">></view>
+        </view>
+        <button type="primary" bind:tap="photoCapture">点击拍摄图片</button>
+        <image src="{{photoLink}}"></image>
+        <button type="primary" bind:tap="videoCapture">点击拍摄视频</button>
+        <image src="{{videoLink}}"></image>
+    </view>
+</view>

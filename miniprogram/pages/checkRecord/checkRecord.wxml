@@ -1,0 +1,31 @@
+<!--pages/checkRecord/checkRecord.wxml-->
+<navigation-bar></navigation-bar>
+<view class="container">
+    <view class="checkBackground">
+        <view class="checkTitle">
+            <view class="checkPlan">日常刷牙</view>
+            <view class="checkPlan">肌肉训练</view>
+            <view class="checkPlan">佩戴情况</view>
+        </view>
+        <view class="checkContent">
+            <view class="checkContentTitle">
+                <view class="checkContentTitle1">
+                    <view class="checkContentTitle11">日常刷牙</view>
+                    <view class="checkContentTitle12">频率：每天</view>
+                </view>
+                <view class="checkContentTitle2">
+                    <view class="checkContentTitle21">10</view>
+                    <view class="checkContentTitle21" style="color: #F56C6C;">2</view>
+                    <view class="checkContentTitle21">83.3%</view>
+                </view>
+                <view class="checkContentTitle3">
+                    <view style="width: 33%;">累计打卡</view>
+                    <view style="width: 33%;">漏打卡</view>
+                    <view style="width: 33%;">打卡率</view>
+                </view>
+            </view>
+            <view class="checkRecordTitle">打卡记录</view>
+            <view class="checkRecord">1234</view>
+        </view>
+    </view>
+</view>

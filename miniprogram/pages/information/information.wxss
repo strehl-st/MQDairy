@@ -1,0 +1,78 @@
+/* pages/information/information.wxss */
+.infoBcakground{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FFFFFF;
+    border-radius: 20px 20px 0px 0px;
+    width: 100%;
+    height: 85.2vh;
+}
+
+.infoImage{
+    width: 96px;
+    height: 96px;
+    margin-top: -32px;
+    border-radius: 48px;
+    background: #D8D8D8;
+    z-index: 1000;
+}
+
+.infoClick{
+    width: 100px;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #C0C0C0;
+    text-align: center;
+}
+
+.infoBind1{
+    width: 76px;
+    height: 20px;
+    margin-right: 280px;
+    margin-bottom: 6px;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 4px;
+    background: #EA8E63;
+    color: #FFFFFF;
+}
+
+.infoBind2{
+    width: 76px;
+    height: 20px;
+    margin-right: 70%;
+    margin-bottom: 6px;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 4px;
+    background: #D8D8D8;
+    color: #767676;
+}
+
+.infoRow{
+    width: 100%;
+    height: 32px;
+    line-height: 32px;
+    border-bottom: 0.5px solid #D8D8D8;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.infoRowTitle{
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+.infoRowContent{
+    width: 200px;
+    font-size: 16px;
+    text-align: center;
+}
+
+.infoRowBind{
+    margin-top: 25px;
+    font-size: 14px;
+    color: #767676;
+}

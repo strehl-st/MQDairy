@@ -1,0 +1,99 @@
+/* pages/checkRecord/checkRecord.wxss */
+.checkBackground{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    /* height: 86vh; */
+    background-color: #FFFFFF;
+}
+
+.checkTitle{
+    width: 100%;
+    height: 48px;
+    background-color: #FFFFFF;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 18px;
+}
+
+.checkPlan{
+    width: 33%;
+    text-align: center;
+}
+
+.checkContent{
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #D1E9F5 0%, rgba(245, 247, 249, 0) 100%);
+    display: flex;
+    flex-direction: column;
+}
+
+.checkContentTitle{
+    width: 90%;
+    height: 102px;
+    margin: 10px auto;
+    border-radius: 8px;
+    background: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+}
+
+.checkContentTitle1{
+    height: 40px;
+    line-height: 40px;
+    display: flex;
+    flex-direction: row;
+}
+
+.checkContentTitle11{
+    font-size: 18px;
+    margin-left: 18px;
+}
+
+.checkContentTitle12{
+    line-height: 45px;
+    font-size: 14px;
+    color: #8F9092;
+    margin-left: 15px;
+}
+
+.checkContentTitle2{
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    font-size: 16px;
+    text-align: center;
+    justify-content: center;
+}
+.checkContentTitle21{
+    width: 33%;
+    color: #3D3D3D;
+}
+.checkContentTitle3{
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    font-size: 14px;
+    text-align: center;
+    color: #8F9092;
+    justify-content: center;
+}
+
+
+.checkRecordTitle{
+    margin-left: 5%;
+    margin-bottom: 5px;
+    font-size: 18px;
+    color: #606266;
+}
+
+.checkRecord{
+    width: 90%;
+    height: 215px;
+    margin: 5px auto;
+    border-radius: 8px;
+    background: #FFFFFF;
+}

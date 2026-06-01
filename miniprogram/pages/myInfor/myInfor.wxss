@@ -1,0 +1,110 @@
+/* pages/myInfor/myInfor.wxss */
+.infoBcakground{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F5F5F5;
+    border-radius: 20px 20px 0px 0px;
+    width: 100%;
+    height: 85.2vh;
+}
+
+.infoRow1{
+    width: 100%;
+    height: 75px;
+    display: flex;
+    flex-direction: row;
+    border-radius: 20px 20px 0px 0px;
+    background-color: #FFFFFF;
+}
+
+.infoImage{
+    width: 88px;
+    height: 88px;
+    margin-left: 20px;
+    margin-top: -25px;
+    border-radius: 44px;
+    background: #D8D8D8;
+    z-index: 1000;
+}
+
+.infoName{
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.infoName1{
+    margin-top: 20px;
+    margin-left: 5px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.infoName2{
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: 500;
+    color: #3D3D3D;
+}
+
+.infoBind{
+    margin-top: 5px;
+    display: flex;
+    flex-direction: row;
+    font-size: 14px;
+}
+
+.infoNameBind1{
+    margin-left: -2px;
+    text-align: center;
+    width: 76px;
+    height: 20px;
+    border-radius: 4px;
+    background: #EA8E63;
+    color: #FFFFFF;
+}
+
+.infoNameBind2{
+    margin-left: -2px;
+    text-align: center;
+    width: 76px;
+    height: 20px;
+    border-radius: 4px;
+    background: #D8D8D8;
+    color: #767676;
+}
+
+.infoBindTip{
+    margin-left: 14px;
+    color: #EA8E63;
+}
+
+.infoRow2{
+    width: 100%;
+    height: 55px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    background-color: #FFFFFF;
+}
+
+.infoRowImage{
+    width: 20px;
+    height: 20px;
+    margin-left: 15px;
+}
+
+.infoRowTitle{
+    margin-left: 15px;
+    font-size: 16px;
+    color: #3D3D3D;
+}
+
+.infoRowRight{
+    margin-left: auto;
+    margin-right: 15px;
+    font-size: 26px;
+    color: #767676;
+}

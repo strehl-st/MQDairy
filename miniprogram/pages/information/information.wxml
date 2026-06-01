@@ -1,0 +1,35 @@
+<!--pages/information/information.wxml-->
+<navigation-bar leftBar="{{true}}" middleBar="{{false}}"></navigation-bar>
+<view class="container">
+    <view class="infoBcakground" style="margin-top: 0.8vh;">
+        <image mode="widthFix" class="infoImage"></image>
+        <view class="infoClick">点击更换</view>
+        <view wx:if="{{onBind}}" class="infoBind1">已绑定病例</view>
+        <view wx:if="{{!onBind}}" class="infoBind2">未绑定病例</view>
+        <view class="infoRow">
+            <view class="infoRowTitle">昵称</view>
+            <view class="infoRowContent">金凯洋</view>
+        </view>
+        <view class="infoRow">
+            <view class="infoRowTitle">性别</view>
+            <view class="infoRowContent">男</view>
+        </view>
+        <view class="infoRow">
+            <view class="infoRowTitle">年龄</view>
+            <view class="infoRowContent">2455555s5555</view>
+        </view>
+        <view class="infoRow">
+            <view class="infoRowTitle">牙齿情况</view>
+            <view class="infoRowContent">正常/正常</view>
+        </view>
+        <view class="infoRow">
+            <view class="infoRowTitle">治疗系列</view>
+            <view class="infoRowContent">TB臻美</view>
+        </view>
+        <view class="infoRow">
+            <view class="infoRowTitle">就诊医院</view>
+            <view class="infoRowContent">淑美口腔美口腔美</view>
+        </view>
+        <view wx:if="{{!onBind}}" class="infoRowBind">联系医生绑定就诊病例哦~</view>
+    </view>
+</view>

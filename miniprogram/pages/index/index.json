@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "navigation-bar": "/components/navigation_bar/navigation_bar",
+    "clock": "/components/clock/clock",
+    "modal": "/components/modal/modal"
+  }
+}

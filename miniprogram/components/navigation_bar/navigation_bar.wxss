@@ -1,0 +1,51 @@
+/* components/navigation_bar.wxss */
+.navigation {
+    position: fixed;
+    width: 100%;
+    height: 14vh;
+    top: 0;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.navigation-left{
+    position: absolute;
+    left: 10px;
+    width: 87px;
+    height: 30px;
+    border: 0.5px solid rgba(255, 255, 255, 0.5);
+    background-color: rgba( 0, 0, 0, .15);
+    border-radius: 999px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navigation-bar{
+    width: 24px;
+}
+
+.navigation .navigation-bg {
+    position: absolute;
+    width: 100%;
+}
+
+.navigation .navigation-title {
+    position: absolute;
+    width: 33%;
+    margin-left: 33%;
+    margin-top: 6vh;
+}
+
+.navigation .navigation-book {
+    position: absolute;
+    width: 50%;
+    margin-left: 53%;
+    margin-top: -7vh;
+}
+
+.navigation-bg2 {
+    position: absolute;
+    width: 100%;
+    z-index: -1;
+}

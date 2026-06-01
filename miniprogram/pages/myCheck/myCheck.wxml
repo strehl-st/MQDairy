@@ -1,0 +1,36 @@
+<navigation-bar leftBar="{{true}}"></navigation-bar>
+<view class="container">
+    <view class="checkBackground">
+        <view wx:if="{{checkPlan}}" class="checkPlan">
+            <view class="checkPlanTitle">我的打卡</view>
+            <view class="checkPlanContent" bind:tap="toCheckIn">
+                <image mode="widthFix" class="checkPlanImage" src="/static/checkPlan.png"></image>
+                <view class="checkPlanText">
+                    <view class="checkPlanText1">#肌肉训练</view>
+                    <view class="checkPlanText2">进行中</view>
+                </view>
+                <view class="checkPlanButton">去打卡</view>
+            </view>
+            <view class="checkPlanContent">
+                <image mode="widthFix" class="checkPlanImage" src="/static/checkPlan.png"></image>
+                <view class="checkPlanText">
+                    <view class="checkPlanText1">#佩戴情况</view>
+                    <view class="checkPlanText2">进行中</view>
+                </view>
+                <view class="">距离下个打卡日还有</view><view>3</view><view>天</view>
+            </view>
+            <view style="height: 0.5px;width: 112%;background: #E7E7E7;margin-left: -6%;margin-top:100px;"></view>
+            <view class="checkPlanContent"  bind:tap="toCheckRecord">
+                <image mode="widthFix" class="checkPlanImage" src="/static/checkPlan.png"></image>
+                <view class="checkPlanText">
+                    <view class="checkPlanText1">#佩戴情况</view>
+                    <view class="checkPlanText3">已结束</view>
+                </view>
+            </view>
+        </view>
+        <view wx:else class="checkNoPlan">
+            <view>尚未参与任何打卡哦~</view>
+            <view style="margin-top: 10px;">如有需要请联系医生开通~</view>
+        </view>
+    </view>
+</view>

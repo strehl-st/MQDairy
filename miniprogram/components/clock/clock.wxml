@@ -1,0 +1,30 @@
+<!--components/clock/clock.wxml-->
+<view class="clockClock">
+    <view class="clockGreyCircle"></view>
+    <view class="clockCanvas" >
+        <canvas id="clockCanvas" type="2d" style="width: 100%; height: 266px;"/>
+    </view>
+    <view class="clockWhiteCircle">
+        <view class="clockWhiteCircle1"></view>
+    </view>
+    <image mode="aspectFit" class="clockWhiteLine" src="/static/clock.png"></image>
+    <view class="clockScale1">24</view>
+    <view class="clockScale2">18</view>
+    <view class="clockScale3">12</view>
+    <view class="clockScale4">6</view>
+    <view wx:if="{{!ifStartWear}}">
+        <view class="clockText">每天所需佩戴时间</view>
+        <view class="clockTime">{{wearTime}}</view>
+    </view>
+    <view wx:else>
+        <view class="clockText">剩余所需佩戴时间</view>
+        <view class="clockTime">{{wearTime}}</view>
+        <view wx:if="{{ifWear}}">
+            <image mode="aspectFill" class="clockButton" src="/static/clockOn.png"></image>
+        </view>
+        <view wx:else>
+            <image mode="aspectFill" class="clockButton" src="/static/clockOff.png"></image>
+        </view>
+    </view>
+    
+</view>

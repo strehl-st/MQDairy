@@ -1,0 +1,109 @@
+/* pages/checkIn/checkIn.wxss */
+.checkBackground{
+    height: 100vh;
+    background: linear-gradient(180deg, #3DAEFC 0%, #88CCF7 19%, #F9F5E6 50%, #FFF5EB 55%, #F9F7F1 84%);
+}
+
+.checkTitle{
+    height: 120px;
+    padding-top: 12vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.checkTitleText{
+    width: 60%;
+    margin-left: 18px;
+    text-align: center;
+    font-size: 36px;
+    color: #FFFFFF;
+}
+
+.checkTitleImage{
+    width: 120px;
+    margin-right: 18px;
+}
+
+.checkInfo{
+    width: 90%;
+    height: 75px;
+    margin: 5px auto;
+    border-radius: 5px;
+    background: #FFFFFF;
+    display: flex;
+}
+
+.checkInfoImage{
+    width: 52px;
+    height: 52px;
+    margin-left: 10px;
+    margin-top: 5px;
+    border-radius: 100px;
+    background: #D8D8D8;
+}
+
+.checkInfo1{
+    font-size: 14px;
+    display: flex;
+    flex-direction: row;
+    /* align-items: center; */
+}
+
+.checkInfo11{
+    margin-top: 10px;
+    width: 56px;
+    text-align: center;
+}
+
+.checkInfo12{
+    margin-top: 10px;
+    margin-left: 15px;
+    width: 75px;
+    height: 19px;
+    border-radius: 5px;
+    background: #DEF1F9;
+    color: #88CCF7;
+    text-align: center;
+}
+
+.checkInfo13{
+    width: 100px;
+    height: 30px;
+    margin-left: 10px;
+    text-align: center;
+
+}
+
+.checkInfo2{
+    line-height: 26px;
+    font-size: 14px;
+    color: #F08209;
+}
+
+.checkInImage{
+    width: 90%;
+    margin: -28px 5% 0 5%;
+    position: absolute;
+}
+
+.checkCalendar{
+    width: 90%;
+    height: 203px;
+    margin: 10px 5% 0 5%;
+    border-radius: 5px;
+    background: #FFFFFF;
+    display: flex;
+    box-shadow: 0px 4px 5px 0px rgba(0, 0, 0, 0.302);
+}
+
+.checkCalendarTitle{
+    width: 100%;
+    height: 79px;
+    background: linear-gradient(180deg, #D5E7F3 21%, #FFFFFF 89%);
+}
+
+.checkCalendarTitle1{
+    margin-top: 18px;
+}
